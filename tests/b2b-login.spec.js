@@ -12,6 +12,6 @@ const { test, expect } = require('@playwright/test');
   });
 
   test('Invalid login', async () => {
-    await loginPage.login('wmahesh+orukayak@getcarnera.com', 'B2btail341');
+    await loginPage.login('wmahesh+orukayak@getcarnera.com', 'B2btail3412');
     await expect(loginPage.errorMessage).toBeVisible();
   });
